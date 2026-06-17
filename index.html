@@ -1,0 +1,940 @@
+
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Office Furniture Group: one system for every install | BigChange</title>
+<meta name="description" content="A tailored proposal for Office Furniture Group. Put scheduling, tracking, proof of delivery and Xero invoicing on one system — from the email in to the invoice out.">
+<meta name="author" content="Emilio Lavia, BigChange">
+<meta property="og:title" content="Office Furniture Group & BigChange: one system for every install.">
+<meta property="og:description" content="Ditch the spreadsheets, the whiteboard and the paper. Book, schedule, prove and invoice every job in one place.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://i.postimg.cc/9QYhwmgK/Big-Change-Logo1.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,400;8..144,500;8..144,700;8..144,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet" />
+
+<style>
+/* ----------------------------------------------------------------
+   Brand tokens — BigChange
+   ---------------------------------------------------------------- */
+:root {
+  --bc-energy-blue: #0072CE;
+  --bc-energy-blue-dark: #005bb5;
+  --bc-navy: #0A2240;
+  --bc-navy-soft: #142b4d;
+  --bc-green: #28E289;
+  --bc-orange: #FF6B00;
+  --bc-light-grey: #F4F4F4;
+  --bc-charcoal: #282922;
+  --bc-white: #FFFFFF;
+  --bc-rule: #e5e7eb;
+
+  --font-heading: "Roboto Flex", "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Inter", "Helvetica Neue", Arial, sans-serif;
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+
+  --shadow-sm: 0 1px 2px rgba(10, 34, 64, 0.06), 0 1px 3px rgba(10, 34, 64, 0.04);
+  --shadow-md: 0 4px 10px -2px rgba(10, 34, 64, 0.08), 0 2px 4px -2px rgba(10, 34, 64, 0.05);
+  --shadow-lg: 0 18px 38px -12px rgba(10, 34, 64, 0.22), 0 6px 12px -6px rgba(10, 34, 64, 0.10);
+
+  --container: 1180px;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  font-family: var(--font-body);
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--bc-charcoal);
+  background: var(--bc-white);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+img { max-width: 100%; display: block; }
+a { color: var(--bc-energy-blue); text-decoration: none; transition: color .2s var(--ease); }
+a:hover { color: var(--bc-energy-blue-dark); }
+
+h1, h2, h3, h4 {
+  font-family: var(--font-heading);
+  color: var(--bc-navy);
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+  font-weight: 700;
+}
+h1 { font-size: clamp(2.1rem, 4.4vw, 3.4rem); font-weight: 800; letter-spacing: -0.025em; }
+h2 { font-size: clamp(1.7rem, 3.2vw, 2.4rem); }
+h3 { font-size: 1.25rem; }
+h4 { font-size: 1.05rem; font-weight: 600; }
+p { margin: 0; }
+
+.material-symbols-outlined {
+  font-family: 'Material Symbols Outlined';
+  font-weight: normal; font-style: normal; line-height: 1;
+  letter-spacing: normal; text-transform: none; display: inline-block;
+  white-space: nowrap; word-wrap: normal; direction: ltr;
+  -webkit-font-feature-settings: 'liga'; -webkit-font-smoothing: antialiased;
+}
+
+::selection { background: var(--bc-energy-blue); color: var(--bc-white); }
+:focus-visible { outline: 3px solid var(--bc-energy-blue); outline-offset: 2px; border-radius: 4px; }
+
+/* Layout primitives */
+.container { max-width: var(--container); margin: 0 auto; padding: 0 28px; }
+section { padding: clamp(64px, 9vw, 110px) 0; }
+.section-bg-light { background: var(--bc-light-grey); }
+.section-bg-navy { background: var(--bc-navy); color: var(--bc-white); }
+.section-bg-navy h2, .section-bg-navy h3, .section-bg-navy h4 { color: var(--bc-white); }
+
+.eyebrow {
+  display: inline-block; font-family: var(--font-body); font-size: 0.78rem;
+  font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase;
+  color: var(--bc-energy-blue); margin-bottom: 14px;
+}
+.section-bg-navy .eyebrow { color: var(--bc-green); }
+
+.lede { font-size: 1.15rem; color: #4b5563; max-width: 760px; line-height: 1.6; }
+.section-bg-navy .lede { color: rgba(255,255,255,0.78); }
+
+.section-head { max-width: 780px; margin-bottom: 56px; }
+.section-head h2 { margin-bottom: 14px; }
+
+/* Buttons */
+.btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-family: var(--font-body); font-weight: 700; font-size: 0.98rem;
+  padding: 14px 24px; border-radius: var(--radius-sm); border: 1px solid transparent;
+  cursor: pointer; transition: all .25s var(--ease); text-decoration: none; letter-spacing: -0.005em;
+}
+.btn-primary { background: var(--bc-energy-blue); color: var(--bc-white); box-shadow: 0 4px 14px -4px rgba(0, 114, 206, 0.45); }
+.btn-primary:hover { background: var(--bc-energy-blue-dark); color: var(--bc-white); transform: translateY(-1px); }
+.btn-green { background: var(--bc-green); color: var(--bc-navy); }
+.btn-green:hover { background: #1fc878; color: var(--bc-navy); transform: translateY(-1px); }
+.btn-ghost { background: transparent; color: var(--bc-white); border-color: rgba(255,255,255,0.35); }
+.btn-ghost:hover { background: var(--bc-white); color: var(--bc-navy); }
+.btn .arrow { transition: transform .25s var(--ease); }
+.btn:hover .arrow { transform: translateX(3px); }
+
+/* Hero */
+#hero {
+  background:
+    radial-gradient(1000px 600px at 100% 0%, rgba(0, 114, 206, 0.18), transparent 60%),
+    radial-gradient(800px 500px at 0% 100%, rgba(40, 226, 137, 0.08), transparent 60%),
+    var(--bc-navy);
+  color: var(--bc-white); padding: clamp(64px, 8vw, 100px) 0; position: relative; overflow: hidden;
+}
+#hero h1, #hero p { color: var(--bc-white); }
+.hero-logos { display: flex; align-items: center; gap: 22px; margin-bottom: 44px; flex-wrap: wrap; }
+.hero-logos img { height: 46px; }
+.hero-logos .ofg-logo { height: 54px; background: #fff; border-radius: 8px; padding: 6px 12px; }
+.hero-logos .divider { width: 1px; height: 32px; background: rgba(255,255,255,0.25); }
+.hero-tagline {
+  display: inline-flex; align-items: center; gap: 10px; padding: 6px 14px;
+  background: rgba(40, 226, 137, 0.12); border: 1px solid rgba(40, 226, 137, 0.3);
+  border-radius: 100px; font-size: 0.85rem; font-weight: 600; letter-spacing: 0.04em;
+  color: var(--bc-green); margin-bottom: 28px;
+}
+.hero-tagline .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--bc-green); box-shadow: 0 0 0 4px rgba(40, 226, 137, 0.18); }
+#hero h1 { max-width: 940px; margin-bottom: 26px; }
+#hero h1 .highlight { color: var(--bc-green); }
+#hero .hero-subhead { font-size: clamp(1.05rem, 1.6vw, 1.2rem); max-width: 780px; color: rgba(255,255,255,0.82); margin-bottom: 40px; line-height: 1.6; }
+.hero-cta { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 56px; }
+
+.video-frame { max-width: 880px; margin: 0 auto; border-radius: var(--radius-lg); overflow: hidden; box-shadow: 0 30px 60px -20px rgba(0,0,0,0.6), 0 0 0 1px rgba(255,255,255,0.06); background: #000; }
+.video-frame .ratio { position: relative; padding-bottom: 56.25%; height: 0; }
+.video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.video-caption { text-align: center; font-size: 0.88rem; color: rgba(255,255,255,0.55); margin-top: 18px; letter-spacing: 0.04em; }
+
+/* Current vs Future */
+.split-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; position: relative; }
+.split-grid::before { content: ""; position: absolute; left: 50%; top: 12%; bottom: 12%; width: 1px; background: var(--bc-rule); transform: translateX(-0.5px); }
+.state-card { padding: 36px 32px; border-radius: var(--radius-md); background: var(--bc-white); border: 1px solid var(--bc-rule); position: relative; }
+.state-card .state-label {
+  display: inline-flex; align-items: center; gap: 8px; font-family: var(--font-body);
+  font-size: 0.78rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
+  padding: 5px 11px; border-radius: 100px; margin-bottom: 24px;
+}
+.state-card.current .state-label { background: rgba(255, 107, 0, 0.1); color: var(--bc-orange); }
+.state-card.future .state-label { background: rgba(40, 226, 137, 0.14); color: #15a05f; }
+.state-card h3 { font-size: 1.5rem; margin-bottom: 22px; color: var(--bc-navy); }
+.state-card ul { list-style: none; }
+.state-card li { padding-left: 28px; position: relative; margin-bottom: 18px; font-size: 0.98rem; line-height: 1.55; }
+.state-card li:last-child { margin-bottom: 0; }
+.state-card li::before { content: ""; position: absolute; left: 0; top: 7px; width: 14px; height: 14px; border-radius: 4px; }
+.state-card.current li::before { background: rgba(255, 107, 0, 0.12); border: 2px solid var(--bc-orange); }
+.state-card.future li::before { background: var(--bc-green); }
+.state-card li strong { color: var(--bc-navy); }
+
+/* Pain -> Solution -> Outcome */
+.psoblock { display: grid; grid-template-columns: 80px 1fr; gap: 36px; padding: 44px 0; border-top: 1px solid var(--bc-rule); align-items: start; }
+.psoblock:last-child { border-bottom: 1px solid var(--bc-rule); }
+.psoblock .num { font-family: var(--font-heading); font-size: 3rem; font-weight: 800; letter-spacing: -0.03em; line-height: 1; color: var(--bc-energy-blue); font-feature-settings: "tnum"; }
+.psoblock-body h3 { font-size: 1.45rem; margin-bottom: 16px; color: var(--bc-navy); max-width: 720px; }
+.psoblock-body p { font-size: 1.02rem; line-height: 1.65; max-width: 760px; margin-bottom: 14px; color: #3f4252; }
+.psoblock-body p:last-child { margin-bottom: 0; }
+.outcome {
+  display: inline-flex; align-items: center; gap: 10px; background: rgba(40, 226, 137, 0.12);
+  border-left: 3px solid var(--bc-green); padding: 12px 18px; border-radius: 0 6px 6px 0;
+  margin-top: 10px; font-weight: 600; color: var(--bc-navy); font-size: 0.97rem;
+}
+.outcome svg { color: #15a05f; flex-shrink: 0; }
+
+/* Per-point Today vs BigChange contrast */
+.contrast { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 0 0 22px; max-width: 760px; }
+.contrast-col { padding: 16px 18px; border-radius: var(--radius-sm); border: 1px solid var(--bc-rule); }
+.contrast-col.now { background: rgba(255, 107, 0, 0.05); border-color: rgba(255, 107, 0, 0.25); }
+.contrast-col.bc { background: rgba(40, 226, 137, 0.07); border-color: rgba(40, 226, 137, 0.35); }
+.contrast-tag { display: inline-block; font-family: var(--font-body); font-size: 0.7rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 8px; }
+.contrast-tag.now { color: var(--bc-orange); }
+.contrast-tag.bc { color: #15a05f; }
+.contrast-col p { font-size: 0.92rem; line-height: 1.5; color: #3f4252; margin: 0; max-width: none; }
+.contrast-col p strong { color: var(--bc-navy); }
+
+/* Inline pull-quote */
+.inline-quote { margin-top: 24px; padding: 28px 32px; background: var(--bc-light-grey); border-left: 4px solid var(--bc-energy-blue); border-radius: 0 var(--radius-md) var(--radius-md) 0; max-width: 760px; }
+.inline-quote .quote-text { font-family: var(--font-heading); font-size: 1.25rem; font-weight: 500; line-height: 1.4; color: var(--bc-navy); margin-bottom: 14px; letter-spacing: -0.01em; }
+.inline-quote .quote-meta { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.inline-quote .quote-meta .who { font-size: 0.92rem; color: #4b5563; }
+.inline-quote .quote-meta .who strong { color: var(--bc-navy); }
+.inline-quote .stat-pill { display: inline-flex; align-items: center; gap: 6px; background: var(--bc-navy); color: var(--bc-white); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.04em; padding: 6px 12px; border-radius: 100px; }
+.inline-quote .quote-desc { font-size: 0.88rem; color: #6b7280; margin-top: 12px; line-height: 1.55; }
+
+/* Platform Features header + AI banner */
+#platform-features { background-color: #eef2f6; border-top: 1px solid var(--bc-rule); border-bottom: 1px solid var(--bc-rule); }
+.hub-header-row { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; margin-bottom: 48px; }
+.hub-header-row .section-head { margin-bottom: 0; }
+.ai-banner { background: linear-gradient(135deg, var(--bc-navy) 0%, #142b4d 100%); color: white; padding: 24px 32px; border-radius: var(--radius-md); display: flex; align-items: center; gap: 24px; box-shadow: var(--shadow-lg); }
+.ai-banner .ai-icon { width: 56px; height: 56px; background: rgba(40, 226, 137, 0.15); color: var(--bc-green); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; border: 1px solid rgba(40, 226, 137, 0.3); }
+.ai-banner .ai-icon .material-symbols-outlined { font-size: 32px; }
+.ai-banner h3 { color: #fff; font-size: 1.2rem; margin-bottom: 6px; }
+.ai-banner p { color: rgba(255,255,255,0.85); font-size: 0.92rem; line-height: 1.5; }
+
+/* Interactive grid explorer */
+.platform-explorer { display: grid; grid-template-columns: 0.82fr 1.18fr; gap: 28px; align-items: start; }
+.explorer-detail { background: var(--bc-white); border: 1px solid var(--bc-rule); border-radius: var(--radius-md); padding: 44px 40px; box-shadow: var(--shadow-sm); min-height: 360px; display: flex; flex-direction: column; justify-content: center; position: sticky; top: 24px; }
+#feature-display-content { transition: opacity .25s ease; }
+#feature-display-content .detail-icon { width: 62px; height: 62px; border-radius: 14px; background: rgba(0, 114, 206, 0.1); display: flex; align-items: center; justify-content: center; margin-bottom: 20px; }
+#feature-display-content .detail-icon .material-symbols-outlined { font-size: 34px; color: var(--bc-energy-blue); }
+#feature-display-content h3 { font-size: 1.5rem; margin-bottom: 12px; }
+#feature-display-content p { font-size: 1.02rem; color: #3f4252; line-height: 1.6; }
+.explorer-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.feature-tile { font-family: var(--font-body); background: var(--bc-white); border: 1px solid var(--bc-rule); border-radius: var(--radius-md); padding: 20px 14px; text-align: center; cursor: pointer; transition: transform .2s var(--ease), box-shadow .2s var(--ease), border-color .2s var(--ease), background .2s var(--ease); display: flex; flex-direction: column; align-items: center; gap: 9px; }
+.feature-tile .material-symbols-outlined { font-size: 28px; color: var(--bc-energy-blue); transition: color .2s var(--ease); }
+.feature-tile .tile-name { font-size: 0.82rem; font-weight: 600; color: var(--bc-navy); line-height: 1.25; transition: color .2s var(--ease); }
+.feature-tile:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); border-color: var(--bc-energy-blue); }
+.feature-tile.active { background: var(--bc-navy); border-color: var(--bc-navy); }
+.feature-tile.active .material-symbols-outlined { color: var(--bc-green); }
+.feature-tile.active .tile-name { color: var(--bc-white); }
+
+/* Credibility */
+.cred-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 28px; align-items: stretch; }
+.case-card { background: var(--bc-white); border: 1px solid var(--bc-rule); border-radius: var(--radius-md); padding: 38px 36px; display: flex; flex-direction: column; transition: transform .3s var(--ease), box-shadow .3s var(--ease), border-color .3s var(--ease); }
+.case-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); border-color: rgba(0, 114, 206, 0.2); }
+.case-card .wordmark { font-family: var(--font-heading); font-weight: 800; font-size: 1.35rem; color: var(--bc-navy); letter-spacing: -0.02em; margin-bottom: 18px; }
+.case-card .sector { font-size: 0.78rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #6b7280; margin-bottom: 12px; }
+.case-card .big-stat { font-family: var(--font-heading); font-size: 1.6rem; font-weight: 700; letter-spacing: -0.02em; line-height: 1.2; color: var(--bc-navy); margin-bottom: 18px; }
+.case-card .big-stat .accent { color: var(--bc-energy-blue); }
+.case-card p { font-size: 0.98rem; line-height: 1.6; color: #4b5563; flex-grow: 1; margin-bottom: 22px; }
+.case-card .case-link { font-weight: 600; font-size: 0.92rem; color: var(--bc-orange); display: inline-flex; align-items: center; gap: 6px; }
+.case-card .case-link:hover { color: #d65a00; }
+.case-card .case-link svg { width: 14px; height: 14px; transition: transform .2s var(--ease); }
+.case-card .case-link:hover svg { transform: translateX(3px); }
+.cred-why { background: var(--bc-navy); color: var(--bc-white); border-radius: var(--radius-md); padding: 38px 36px; display: flex; flex-direction: column; justify-content: center; }
+.cred-why h3 { color: var(--bc-white); font-size: 1.3rem; margin-bottom: 20px; }
+.cred-why ul { list-style: none; }
+.cred-why li { padding-left: 30px; position: relative; margin-bottom: 18px; font-size: 0.98rem; line-height: 1.5; color: rgba(255,255,255,0.85); }
+.cred-why li:last-child { margin-bottom: 0; }
+.cred-why li strong { color: var(--bc-white); }
+.cred-why li .material-symbols-outlined { position: absolute; left: 0; top: 1px; font-size: 20px; color: var(--bc-green); }
+
+/* Implementation / Elite / Gantt */
+.timeline-wrapper { display: grid; grid-template-columns: 1fr 3fr; gap: 30px; margin-bottom: 28px; background: var(--bc-white); padding: 36px; border-radius: var(--radius-md); border: 1px solid var(--bc-rule); }
+.timeline-labels { display: flex; flex-direction: column; justify-content: space-around; text-align: right; padding-right: 24px; font-weight: 600; font-size: 0.88rem; color: var(--bc-navy); border-right: 1px solid var(--bc-rule); }
+.timeline-chart { position: relative; padding-left: 16px; }
+.timeline-months { display: grid; grid-template-columns: repeat(6, 1fr); text-align: center; font-size: 0.78rem; font-weight: 600; color: #6b7280; margin-bottom: 12px; letter-spacing: 0.04em; text-transform: uppercase; }
+.timeline-grid-lines { position: absolute; top: 28px; bottom: 0; left: 16px; right: 0; display: grid; grid-template-columns: repeat(6, 1fr); z-index: 0; pointer-events: none; }
+.timeline-grid-lines div { border-left: 1px dashed #d8dee6; }
+.timeline-bars-container { position: relative; z-index: 1; display: flex; flex-direction: column; justify-content: space-around; height: 260px; }
+.gantt-bar { height: 32px; border-radius: 4px; display: flex; align-items: center; padding: 0 14px; color: white; font-size: 0.82rem; font-weight: 600; cursor: pointer; transition: transform .2s var(--ease), filter .2s var(--ease); position: relative; box-shadow: 0 2px 4px rgba(10, 34, 64, 0.1); border: 0; font-family: var(--font-body); }
+.gantt-bar:hover { transform: translateY(-1px); filter: brightness(1.08); }
+.gantt-bar.active { outline: 2px solid var(--bc-navy); outline-offset: 2px; }
+.gantt-details { background: var(--bc-white); border: 1px solid var(--bc-rule); border-radius: var(--radius-md); padding: 28px; margin-bottom: 44px; transition: opacity .15s var(--ease); }
+.gantt-details h4 { font-size: 1.15rem; margin-bottom: 6px; }
+.gantt-details .timeline-month { font-weight: 600; color: var(--bc-energy-blue); font-size: 0.88rem; margin-bottom: 10px; letter-spacing: 0.04em; text-transform: uppercase; }
+.gantt-details p { font-size: 0.98rem; color: #4b5563; line-height: 1.6; }
+
+.elite-panel { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 44px; }
+.elite-col { border-radius: var(--radius-md); padding: 34px 32px; position: relative; overflow: hidden; }
+.elite-col::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 5px; }
+.elite-col.includes { background: var(--bc-white); border: 1px solid var(--bc-rule); }
+.elite-col.includes::before { background: var(--bc-energy-blue); }
+.elite-col.ideal { background: var(--bc-navy); color: var(--bc-white); }
+.elite-col.ideal::before { background: var(--bc-orange); }
+.elite-col .elite-label { font-family: var(--font-body); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 22px; display: block; }
+.elite-col.includes .elite-label { color: var(--bc-energy-blue); }
+.elite-col.ideal .elite-label { color: var(--bc-green); }
+.elite-col ul { list-style: none; }
+.elite-col li { padding-left: 28px; position: relative; margin-bottom: 14px; font-size: 0.96rem; line-height: 1.5; }
+.elite-col li:last-child { margin-bottom: 0; }
+.elite-col li .material-symbols-outlined { position: absolute; left: 0; top: 1px; font-size: 18px; }
+.elite-col.includes li .material-symbols-outlined { color: var(--bc-energy-blue); }
+.elite-col.ideal li { color: rgba(255,255,255,0.85); }
+.elite-col.ideal li .material-symbols-outlined { color: var(--bc-green); }
+.elite-col.ideal li strong { color: var(--bc-white); }
+
+.support-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.support-card { text-align: left; padding: 28px; background: var(--bc-white); border: 1px solid var(--bc-rule); border-radius: var(--radius-md); transition: transform .25s var(--ease), box-shadow .25s var(--ease); }
+.support-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
+.support-card .support-icon { width: 46px; height: 46px; border-radius: 10px; background: rgba(0, 114, 206, 0.1); color: var(--bc-energy-blue); display: flex; align-items: center; justify-content: center; margin-bottom: 18px; }
+.support-card .support-icon .material-symbols-outlined { font-size: 24px; }
+.support-card h4 { font-size: 1.05rem; margin-bottom: 8px; color: var(--bc-navy); }
+.support-card p { font-size: 0.92rem; color: #6b7280; line-height: 1.55; }
+
+/* Pricing */
+#pricing .pricing-intro { max-width: 760px; }
+.pricing-list { list-style: none; margin: 28px 0 40px; display: grid; grid-template-columns: 1fr 1fr; gap: 14px 28px; max-width: 880px; }
+.pricing-list li { padding-left: 30px; position: relative; font-size: 0.98rem; line-height: 1.5; color: #3f4252; }
+.pricing-list li .material-symbols-outlined { position: absolute; left: 0; top: 1px; font-size: 20px; color: var(--bc-green); }
+.pricing-list li strong { color: var(--bc-navy); }
+.quote-card { background: var(--bc-white); border: 1px solid var(--bc-rule); border-radius: var(--radius-md); overflow: hidden; box-shadow: var(--shadow-md); max-width: 920px; }
+.quote-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.quote-table th { background: var(--bc-navy); color: #fff; padding: 14px 18px; text-align: left; font-family: var(--font-body); font-weight: 600; font-size: 0.82rem; letter-spacing: 0.04em; text-transform: uppercase; }
+.quote-table td { padding: 16px 18px; border-bottom: 1px solid var(--bc-rule); vertical-align: top; }
+.quote-table tbody tr:last-child td { border-bottom: none; }
+.quote-table .item-name { font-weight: 700; color: var(--bc-energy-blue); display: block; margin-bottom: 4px; font-size: 0.92rem; }
+.quote-table .item-desc { font-size: 0.84rem; color: #6b7280; line-height: 1.45; }
+.quote-table .num { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.quote-table .totals-row td { background: var(--bc-light-grey); font-weight: 800; font-size: 1.05rem; color: var(--bc-navy); border-top: 2px solid var(--bc-navy); }
+.pricing-note { font-size: 0.9rem; color: #6b7280; margin: 18px 0 28px; max-width: 920px; }
+.pricing-note strong { color: var(--bc-navy); }
+
+/* Next steps */
+#next-steps { background: radial-gradient(700px 400px at 0% 0%, rgba(40, 226, 137, 0.08), transparent 60%), var(--bc-navy); color: var(--bc-white); }
+.next-steps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-bottom: 44px; }
+.next-step { padding: 32px; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.1); border-radius: var(--radius-md); transition: background .2s var(--ease), border-color .2s var(--ease); }
+.next-step:hover { background: rgba(255,255,255,0.07); border-color: rgba(40, 226, 137, 0.4); }
+.next-step .step-num { font-family: var(--font-heading); font-size: 2.2rem; font-weight: 800; color: var(--bc-green); letter-spacing: -0.03em; line-height: 1; margin-bottom: 16px; }
+.next-step h4 { color: var(--bc-white); font-size: 1.15rem; margin-bottom: 10px; }
+.next-step p { color: rgba(255,255,255,0.72); font-size: 0.94rem; line-height: 1.6; }
+.final-cta { text-align: center; padding-top: 28px; border-top: 1px solid rgba(255,255,255,0.1); }
+.final-cta p { color: rgba(255,255,255,0.7); margin-bottom: 18px; font-size: 1rem; }
+
+footer { background: #061629; color: rgba(255,255,255,0.55); padding: 32px 0; text-align: center; font-size: 0.85rem; }
+footer p { margin-bottom: 4px; }
+
+/* Responsive */
+@media (max-width: 980px) {
+  .split-grid { grid-template-columns: 1fr; }
+  .split-grid::before { display: none; }
+  .hub-header-row { grid-template-columns: 1fr; gap: 24px; }
+  .platform-explorer { grid-template-columns: 1fr; gap: 28px; }
+  .explorer-detail { position: static; min-height: 0; }
+  .ai-banner { flex-direction: column; text-align: center; gap: 16px; align-items: center; }
+  .cred-grid { grid-template-columns: 1fr; }
+  .elite-panel { grid-template-columns: 1fr; }
+  .support-grid { grid-template-columns: 1fr; }
+  .next-steps-grid { grid-template-columns: 1fr; }
+  .pricing-list { grid-template-columns: 1fr; }
+}
+@media (max-width: 700px) {
+  .timeline-wrapper { grid-template-columns: 1fr; padding: 24px; }
+  .timeline-labels { display: none; }
+  .timeline-chart { padding-left: 0; }
+  .timeline-grid-lines { left: 0; }
+  .psoblock { grid-template-columns: 1fr; gap: 16px; padding: 32px 0; }
+  .psoblock .num { font-size: 2.2rem; }
+  .contrast { grid-template-columns: 1fr; }
+  .explorer-grid { grid-template-columns: repeat(2, 1fr); }
+  .hero-cta .btn { width: 100%; justify-content: center; }
+  .quote-table thead { display: none; }
+  .quote-table, .quote-table tbody, .quote-table tr, .quote-table td { display: block; width: 100%; }
+  .quote-table tr { border-bottom: 1px solid var(--bc-rule); padding: 8px 0; }
+  .quote-table td { border: none; padding: 4px 18px; text-align: right; }
+  .quote-table td::before { content: attr(data-label); float: left; font-weight: 700; text-transform: uppercase; font-size: 0.72rem; color: var(--bc-navy); letter-spacing: 0.04em; }
+  .quote-table .item-name, .quote-table .item-desc { text-align: right; }
+  .quote-table .totals-row td { text-align: right; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .reveal { opacity: 0; transform: translateY(20px); transition: opacity .8s var(--ease), transform .8s var(--ease); }
+  .reveal.in-view { opacity: 1; transform: translateY(0); }
+}
+</style>
+</head>
+<body>
+<main>
+
+<!-- ================================================ HERO ================================================ -->
+<section id="hero">
+  <div class="container">
+    <div class="hero-logos">
+      <img src="https://officefg.co.uk/wp-content/uploads/2025/03/officefurniture-logo.jpg.webp" alt="Office Furniture Group" class="ofg-logo">
+      <div class="divider"></div>
+      <img src="https://i.postimg.cc/ydbgqXFm/Big-Change-White.png" alt="BigChange">
+    </div>
+
+    <div class="hero-tagline">
+      <span class="dot"></span>
+      Proposal for Danny Buchan · Office Furniture Group
+    </div>
+
+    <h1>Run every install on <span class="highlight">one system</span> — from the email in to the invoice out.</h1>
+
+    <p class="hero-subhead">Right now it's spreadsheets, email threads and a stack of paper delivery notes, with vehicle tracking sitting on a separate system. This proposal puts the lot under one roof: book, schedule, prove and invoice every job in BigChange — so nothing turns up late, gets damaged unnoticed, or slips through uninvoiced.</p>
+
+    <div class="hero-cta">
+      <a href="#solutions" class="btn btn-green">See how it works <span class="arrow">→</span></a>
+      <a href="#pricing" class="btn btn-ghost">Pricing &amp; next steps</a>
+    </div>
+
+    <div class="video-frame">
+      <div class="ratio">
+        <iframe src="https://copilot.clari.com/guest/sharedCall/6a31a62e1c90822aea2c1ac9?callId=e2ad61a6-fd83-4a1d-a9b7-d7d2d70711fc&callTitle=BigChange%20Demonstration%20for%20Office%20Furniture%20Group%E2%80%8B" allow="fullscreen" allowfullscreen></iframe>
+      </div>
+    </div>
+    <p class="video-caption">Your BigChange demo — worth sharing with the team before Thursday.</p>
+  </div>
+</section>
+
+<!-- ================================================ FROM TODAY TO BIGCHANGE  (comparison leads into the pains) ================================================ -->
+<section id="solutions">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">What we'd solve first</div>
+      <h2>You said it yourself: the business needs one piece of software to manage it all.</h2>
+      <p class="lede">Jobs land by email from the manufacturers and dealers you work for. Your crews head out to take-and-fit, install, move or clear, and the paperwork comes back signed. Today that runs on spreadsheets, a whiteboard and paper, with tracking on a separate system. Point by point: where you are now, where BigChange takes you, and the outcome.</p>
+    </div>
+
+    <div class="pso-list">
+
+      <!-- 01 -->
+      <div class="psoblock">
+        <div class="num">01</div>
+        <div class="psoblock-body">
+          <h3>The stack of delivery notes that never becomes an invoice.</h3>
+          <div class="contrast">
+            <div class="contrast-col now"><span class="contrast-tag now">Today</span><p><strong>Paper that doesn't always get billed.</strong> Signed delivery notes pile up on the desk; some installs are invoiced late, the odd one slips through entirely.</p></div>
+            <div class="contrast-col bc"><span class="contrast-tag bc">On BigChange</span><p><strong>Signed on site, ready for invoice immediately.</strong> The installer signs on the tablet and the job card is immediately raised. Invoice created pre-populated and ready to be sent.</p></div>
+          </div>
+          <p>A signed delivery note only earns the business money once it's billed. When the proof of a job is a sheet of paper that has to travel back to the office and get keyed in, some installs get invoiced late — and a few quietly never get invoiced at all.</p>
+          <p>In BigChange the install is signed off on the tablet on site, and the completed job card and invoice are pre-populated, ready to send to the client. Once paid, the Xero integration updates BigChange automatically. No re-keying, no paper in transit, no double-entry between operations and the accounts.</p>
+          <div class="outcome">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            Every completed install billed — the day it's done.
+          </div>
+
+          <div class="inline-quote">
+            <p class="quote-text">Monthly invoices that once took a daily Excel grind now go out in a few clicks.</p>
+            <div class="quote-meta">
+              <span class="stat-pill">Xero invoicing in a few clicks</span>
+              <span class="who"><strong>Cornwall Waste Care</strong> — waste &amp; clearance, Cornwall</span>
+            </div>
+            <p class="quote-desc">Before BigChange, building the schedule meant an Excel sheet and a couple of hours of trial and error every single day; now completed job-sheets log centrally and invoice through Xero in a few clicks.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 02 -->
+      <div class="psoblock">
+        <div class="num">02</div>
+        <div class="psoblock-body">
+          <h3>Proof the furniture went in — and went in right.</h3>
+          <div class="contrast">
+            <div class="contrast-col now"><span class="contrast-tag now">Today</span><p><strong>No guaranteed proof.</strong> Hard to prove the client signed off and the furniture went in undamaged.</p></div>
+            <div class="contrast-col bc"><span class="contrast-tag bc">On BigChange</span><p><strong>Proof on every job.</strong> Mandatory before-and-after photos, time-stamped and located, with a digital signature.</p></div>
+          </div>
+          <p>You were clear on the call: it comes down to making sure everything arrives in good condition, with photos before and after and the paperwork signed. On paper, that proof is only ever as good as the sheet that makes it back to the office.</p>
+          <p>BigChange makes it mandatory — before-and-after photos stamped with the time and location, a customer signature, and a geofenced check-in — all attached to the job the moment it completes, ready to share with the client.</p>
+          <div class="outcome">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            Undisputable proof on every job, before the van leaves site.
+          </div>
+
+          <div class="inline-quote">
+            <p class="quote-text">Photo proof that goods turned up on time and undamaged — and the false claims all but stopped.</p>
+            <div class="quote-meta">
+              <span class="stat-pill">20% productivity gain</span>
+              <span class="who"><strong>Housing Units</strong> — furniture home delivery &amp; install</span>
+            </div>
+            <p class="quote-desc">Two-man delivery crews capture photo evidence on JobWatch tablets, giving undisputable proof the team arrived on time and left the goods undamaged — which has all but eliminated false claims.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 03 -->
+      <div class="psoblock">
+        <div class="num">03</div>
+        <div class="psoblock-body">
+          <h3>One system — not a spreadsheet, a whiteboard and an inbox.</h3>
+          <div class="contrast">
+            <div class="contrast-col now"><span class="contrast-tag now">Today</span><p><strong>Changes lost in the inbox.</strong> A job tweak buried in an email thread turns into a return visit you swallow the cost of.</p></div>
+            <div class="contrast-col bc"><span class="contrast-tag bc">On BigChange</span><p><strong>One thread, order to sign-off.</strong> Every change lives on the job, not in someone's inbox.</p></div>
+          </div>
+          <p>Your words were <b>"I just want one software to manage it all."</b> Right now the order lands by email, a change gets buried in a thread, and the proof comes back on paper — too many places for one job to go wrong.</p>
+          <!-- EDIT (added): trailing sentence on client self-service status/ETA — spec driver, reqs 30–32 -->
+          <p>BigChange runs the whole job in one thread: order in, scheduled, dispatched, completed and signed. Every update lives on the job itself, so the office and the crews are always looking at the same live picture. Your dealer and manufacturer clients can be given that same view of their own jobs — live status and ETA — which heads off the steady run of "where's my delivery?" calls into the office.</p>
+          <div class="outcome">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            One source of truth, from the email in to the sign-off.
+          </div>
+
+          <div class="inline-quote">
+            <p class="quote-text">A lean back office running dozens of vans — with invoices out within a day.</p>
+            <div class="quote-meta">
+              <span class="stat-pill">Invoices within 24 hours</span>
+              <span class="who"><strong>Rapid Maintenance Solutions</strong> — clearance &amp; maintenance</span>
+            </div>
+            <p class="quote-desc">Real-time visibility let the team raise invoices within 24 hours of completion, and reckon they can run 40–50 vans with just three office staff.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 04 -->
+      <div class="psoblock">
+        <div class="num">04</div>
+        <div class="psoblock-body">
+          <h3>Plan the day — two jobs on a van, or ten.</h3>
+          <div class="contrast">
+            <div class="contrast-col now"><span class="contrast-tag now">Today</span><p><strong>Scheduling by guesswork.</strong> Spreadsheets and whiteboards make it hard to spot which jobs to group onto one van for an out-of-town run.</p></div>
+            <div class="contrast-col bc"><span class="contrast-tag bc">On BigChange</span><p><strong>Routes you can see.</strong> Layer jobs over live van positions and group out-of-town work in a few clicks.</p></div>
+          </div>
+          <p>With the schedule on a spreadsheet and the route on a whiteboard, it's hard to see which jobs sit near each other — so a van goes out half-full, or two head the same way on the same morning.</p>
+          <!-- EDIT (added): trailing sentence on delivery-slot booking against forward vehicle availability — spec reqs 11/12/15 -->
+          <p>A drag-and-drop diary plans each van's day against live positions, so you can group nearby jobs onto one run and slot an urgent take-and-fit onto whoever's closest — whether that's two jobs on the van or ten. And because the diary shows each van's availability weeks ahead, you can book a delivery slot with the client against a vehicle that's genuinely free, rather than promising a date and hoping.</p>
+          <div class="outcome">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            Fuller vans, tighter out-of-town runs, fewer wasted miles.
+          </div>
+        </div>
+      </div>
+
+      <!-- 05 -->
+      <div class="psoblock">
+        <div class="num">05</div>
+        <div class="psoblock-body">
+          <h3>Your trackers and your jobs, under one roof.</h3>
+          <div class="contrast">
+            <div class="contrast-col now"><span class="contrast-tag now">Today</span><p><strong>Tracking on a separate bill.</strong> Your trackers don't talk to the schedule, so you can't see vans against the work they're meant to be doing.</p></div>
+            <div class="contrast-col bc"><span class="contrast-tag bc">On BigChange</span><p><strong>Tracking built in.</strong> Hard-wired trackers are included and sit on the same live map as the jobs.</p></div>
+          </div>
+          <p>BigChange includes hard-wired tracking in the licence and puts your vans on the same map as the work, so the location data sits against the job rather than in a separate tool. Worth checking your current tracker contract terms as this firms up; there may be room to consolidate.</p>
+          <div class="outcome">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            Tracking tied to every job, on one bill.
+          </div>
+        </div>
+      </div>
+
+      <!-- ============================================================ -->
+      <!-- 06 — NEW POINT ADDED (snagging / issues / returns)           -->
+      <!-- Covers spec req 36 (Must Have) & req 37 (Should Have).       -->
+      <!-- This is the ONLY addition to your version. Nothing else      -->
+      <!-- on the page has been changed.                                -->
+      <!-- ============================================================ -->
+      <div class="psoblock">
+        <div class="num">06</div>
+        <div class="psoblock-body">
+          <h3>When something's not right on site — snags, issues and returns, captured.</h3>
+          <div class="contrast">
+            <div class="contrast-col now"><span class="contrast-tag now">Today</span><p><strong>Snags live on paper.</strong> A damaged item or a return gets scribbled on a sheet or fired off in an email, and chasing the resolution means digging back through the thread.</p></div>
+            <div class="contrast-col bc"><span class="contrast-tag bc">On BigChange</span><p><strong>Logged against the job, tracked to close.</strong> The installer records the issue on the tablet — item, type, quantity, photo — and it stays on the job until it's resolved.</p></div>
+          </div>
+          <p>Installs don't always go to plan: a panel arrives marked, a part's missing, or a client wants something taken back. Right now each client has its own way of handling returns, and the detail lives on paper or in someone's inbox — so issues get lost and resolutions go unrecorded.</p>
+          <p>BigChange captures the issue against the job the moment it happens — client SKU, issue type, a short description, quantity affected and a photo — then tracks the resolution or return through to sign-off, with each client's own returns process built into the workflow.</p>
+          <div class="outcome">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            Every snag and return tracked to resolution — nothing lost on paper.
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================================================ PLATFORM FEATURE MATRIX ================================================ -->
+<section id="platform-features">
+  <div class="container">
+
+    <div class="hub-header-row">
+      <div class="section-head">
+        <div class="eyebrow">One platform</div>
+        <h2>Everything the operation needs — in one place, not five.</h2>
+        <p class="lede"><strong>Click any capability to see how it maps to your jobs.</strong></p>
+      </div>
+
+      <div class="ai-banner">
+        <div class="ai-icon">
+          <span class="material-symbols-outlined">bolt</span>
+        </div>
+        <div>
+          <h3>Powered by BigChange Lightning &amp; JustAsk</h3>
+          <p>Backed by serious recent AI investment, Lightning adds an AI layer to your FSM system. Ask <strong>JustAsk</strong> a plain-English question — "which invoices are still open?", "which vans are underused?" — and get the answer instantly, while AI tidies installers' job notes into clean, client-ready records. No AI tax.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="platform-explorer">
+      <div id="feature-display" class="explorer-detail">
+        <div id="feature-display-content"></div>
+      </div>
+
+      <div id="feature-grid" class="explorer-grid"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================ CREDIBILITY ================================================ -->
+<section id="case-studies" class="section-bg-light">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Proven in furniture</div>
+      <h2>A furniture business already runs on this.</h2>
+      <p class="lede">You wouldn't be the first furniture operation to put delivery, proof and the back office on BigChange.</p>
+    </div>
+
+    <div class="cred-grid">
+      <div class="case-card">
+        <div class="wordmark">Utopia Furniture Group</div>
+        <div class="sector">Furniture manufacture &amp; logistics</div>
+        <div class="big-stat">Electronic proof of delivery, <span class="accent">end to end</span>.</div>
+        <p>A build-to-order furniture manufacturer brought BigChange in to replace its proof-of-delivery system and connect its delivery operation seamlessly with sales and manufacturing — the same order-to-sign-off thread you're after, in the same industry.</p>
+        <a href="https://www.bigchange.com/us/case-study/bigchange-transforms-utopia-sales-service-and-delivery-platform" target="_blank" rel="noopener" class="case-link">
+          Read the full story
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </a>
+      </div>
+
+      <div class="cred-why">
+        <h3>Why that matters for OFG</h3>
+        <ul>
+          <li><span class="material-symbols-outlined">check_circle</span><strong>Same vertical.</strong> Furniture, delivered and installed — not a generic field-service fit.</li>
+          <li><span class="material-symbols-outlined">check_circle</span><strong>Same goal.</strong> Proof of delivery captured digitally, without paper making the journey back.</li>
+          <li><span class="material-symbols-outlined">check_circle</span><strong>Same shape.</strong> One connected system from the order through to the invoice.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================ IMPLEMENTATION + ELITE ================================================ -->
+<section id="implementation">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Getting you live</div>
+      <h2>An Elite implementation, built around your spec.</h2>
+      <!-- EDIT (added): trailing sentence on scaling to new UK sites — spec's stated expansion ambition -->
+      <p class="lede">This isn't software you're left to work out for yourself. 'Elite' is BigChange's top-tier onboarding — a bespoke programme of up to 20 sessions, scoped and delivered personally around your 42-point spec and how Office Furniture Group actually works. It's also built to grow with you: the same setup that goes live now is what carries you into the one or two new UK sites on the horizon — no starting over.</p>
+    </div>
+
+    <!-- Gantt -->
+    <div class="timeline-wrapper">
+      <div class="timeline-labels">
+        <div>Discovery &amp; planning</div>
+        <div>Pilot &amp; soft go-live</div>
+        <div>Refinement &amp; rollout</div>
+        <div>Full go-live</div>
+        <div>Post go-live support</div>
+      </div>
+
+      <div class="timeline-chart">
+        <div class="timeline-months">
+          <div>Month 1</div><div>Month 2</div><div>Month 3</div><div>Month 4</div><div>Month 5</div><div>Month 6</div>
+        </div>
+        <div class="timeline-grid-lines">
+          <div></div><div></div><div></div><div></div><div></div><div></div>
+        </div>
+
+        <div class="timeline-bars-container">
+          <button type="button" class="gantt-bar active" style="width: 16.66%; background-color: var(--bc-energy-blue);" data-title="Discovery, planning &amp; system configuration" data-timeline="Month 1" data-description="An intensive opening phase: requirements gathering, workflow mapping against your 42-point spec, and the core system build configured for Office Furniture Group.">
+            <span>Discovery</span>
+          </button>
+          <button type="button" class="gantt-bar" style="width: 16.66%; margin-left: 16.66%; background-color: var(--bc-orange);" data-title="Pilot training, testing &amp; soft go-live" data-timeline="Month 2" data-description="Super-users are trained and start using the system on selected live jobs, so the field gets comfortable before the whole team switches over.">
+            <span>Pilot</span>
+          </button>
+          <button type="button" class="gantt-bar" style="width: 16.66%; margin-left: 33.33%; background-color: #60a5fa;" data-title="System refinement &amp; full training rollout" data-timeline="Month 3" data-description="Pilot feedback drives rapid adjustments while the full training programme runs for the rest of the office and field users.">
+            <span>Rollout</span>
+          </button>
+          <button type="button" class="gantt-bar" style="width: 16.66%; margin-left: 33.33%; background-color: var(--bc-green); color: var(--bc-navy);" data-title="Full go-live" data-timeline="Month 3" data-description="BigChange becomes the primary job-management system across the whole business — order intake, scheduling, field, proof and invoicing.">
+            <span>Go-live</span>
+          </button>
+          <button type="button" class="gantt-bar" style="width: 66.66%; margin-left: 33.33%; background-color: var(--bc-navy);" data-title="Post go-live support" data-timeline="From Month 3 onwards" data-description="Hypercare support keeps the transition smooth, then you move to our UK-based Road-to-Success team for continuous improvement.">
+            <span>Support</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="gantt-details" id="gantt-details-display">
+      <h4 id="gantt-title">Discovery, planning &amp; system configuration</h4>
+      <p class="timeline-month" id="gantt-timeline">Month 1</p>
+      <p id="gantt-description">An intensive opening phase: requirements gathering, workflow mapping against your 42-point spec, and the core system build configured for Office Furniture Group.</p>
+    </div>
+
+    <!-- Elite detail -->
+    <div class="elite-panel">
+      <div class="elite-col includes">
+        <span class="elite-label">What Elite includes</span>
+        <ul>
+          <li><span class="material-symbols-outlined">check</span>Documentation and training manuals</li>
+          <li><span class="material-symbols-outlined">check</span>Workflow training and advanced workflow mapping</li>
+          <li><span class="material-symbols-outlined">check</span>User acceptance testing</li>
+          <li><span class="material-symbols-outlined">check</span>In-app custom guides and webinar libraries</li>
+          <li><span class="material-symbols-outlined">check</span>Subject-matter-expert and stakeholder workshops</li>
+          <li><span class="material-symbols-outlined">check</span>Gap analysis and advanced solutions design</li>
+          <li><span class="material-symbols-outlined">check</span>Project support and hypercare</li>
+          <li><span class="material-symbols-outlined">check</span>Private helpdesks</li>
+        </ul>
+      </div>
+      <div class="elite-col ideal">
+        <span class="elite-label">Why Elite fits OFG</span>
+        <ul>
+          <li><span class="material-symbols-outlined">target</span><strong>Built around your spec.</strong> Scoped and delivered personally against your 42 points — not a login and a manual.</li>
+          <li><span class="material-symbols-outlined">handshake</span><strong>High-touch partnership.</strong> Hands-on help from a dedicated team through go-live and beyond.</li>
+          <li><span class="material-symbols-outlined">rocket_launch</span><strong>A real investment.</strong> The depth that makes the switch land the first time.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Support -->
+    <div class="support-grid">
+      <div class="support-card">
+        <div class="support-icon"><span class="material-symbols-outlined">support_agent</span></div>
+        <h4>Dedicated onboarding manager</h4>
+        <p>One named contact guides you through every step of the implementation, so the rollout stays on track and accountable.</p>
+      </div>
+      <div class="support-card">
+        <div class="support-icon"><span class="material-symbols-outlined">dashboard</span></div>
+        <h4>BigChange Project Portal</h4>
+        <p>A real-time view of your onboarding journey, so you always know exactly where things stand and what's next.</p>
+      </div>
+      <div class="support-card">
+        <div class="support-icon"><span class="material-symbols-outlined">headset_mic</span></div>
+        <h4>24/7 UK-based support</h4>
+        <p>When you need help, you reach an expert at our Leeds HQ — not a chatbot. Award-winning support you can rely on.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================ PRICING ================================================ -->
+<section id="pricing" class="section-bg-light">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Your package</div>
+      <h2>The commercial package.</h2>
+      <p class="lede pricing-intro">Built for the way you run: tablets with tracking for the vans, back-office seats for the team, a fully managed Elite implementation around your 42-point spec, and Xero integration included.</p>
+    </div>
+
+    <div class="quote-card">
+      <table class="quote-table">
+        <thead>
+          <tr>
+            <th scope="col">Qty</th>
+            <th scope="col">Product description</th>
+            <th scope="col">Unit price</th>
+            <th scope="col">Total</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td data-label="Qty">6</td>
+            <td data-label="Product">
+              <span class="item-name">BCA/JobWatchBU-Lightning</span>
+              <span class="item-desc">Lightning – JobWatch Software – Back Office Web User</span>
+            </td>
+            <td data-label="Unit price" class="num">£70.00 / month</td>
+            <td data-label="Total" class="num">£420.00 / month</td>
+          </tr>
+          <tr>
+            <td data-label="Qty">10</td>
+            <td data-label="Product">
+              <span class="item-name">BCA/JobWatchHT-Lightning</span>
+              <span class="item-desc">Lightning – JobWatch Software with Hard-Wired Vehicle Tracking – JobWatch Software and Mobile App Licence with Hard-Wired Vehicle Tracking</span>
+            </td>
+            <td data-label="Unit price" class="num">£70.00 / month</td>
+            <td data-label="Total" class="num">£700.00 / month</td>
+          </tr>
+          <tr>
+            <td data-label="Qty">1</td>
+            <td data-label="Product">
+              <span class="item-name">BCA/Onboarding-Elite</span>
+              <span class="item-desc">Elite – Implementation Package</span>
+            </td>
+            <td data-label="Unit price" class="num">£200.00 / month</td>
+            <td data-label="Total" class="num">£200.00 / month</td>
+          </tr>
+          <tr>
+            <td data-label="Qty">1</td>
+            <td data-label="Product">
+              <span class="item-name">BCA/XERO</span>
+              <span class="item-desc">Xero Link – Link to Xero Accounts software including setup and support from BigChange.</span>
+            </td>
+            <td data-label="Unit price" class="num">£0.00 / month</td>
+            <td data-label="Total" class="num">£0.00 / month</td>
+          </tr>
+          <tr class="totals-row">
+            <td data-label="Total" colspan="3" style="text-align:right;">Monthly subtotal (exc. VAT)</td>
+            <td data-label="Monthly subtotal" class="num">£1,320.00</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="pricing-note"><strong>Lock the rate:</strong> signing this quarter holds the June price of £70 per licence.</p>
+
+    <a href="https://landing.bigchange.com/gZAWNXNco15t1Q2T4D" target="_blank" rel="noopener" class="btn btn-primary">View formal quotation <span class="arrow">→</span></a>
+  </div>
+</section>
+
+<!-- ================================================ NEXT STEPS ================================================ -->
+<section id="next-steps">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">From here</div>
+      <h2 style="color: var(--bc-white);">Three steps to go live.</h2>
+    </div>
+
+    <div class="next-steps-grid">
+      <div class="next-step">
+        <div class="step-num">01</div>
+        <h4>Share it with the team.</h4>
+        <p>Review this proposal and the demo recording with the internal team, so everyone's looking at the same picture.</p>
+      </div>
+      <div class="next-step">
+        <div class="step-num">02</div>
+        <h4>Lock the commercials with Emilio.</h4>
+        <p>Danny and Emilio meet Thursday at 3:00 PM to finalise the commercials and answer any questions from the team.</p>
+      </div>
+      <div class="next-step">
+        <div class="step-num">03</div>
+        <h4>Sign and start.</h4>
+        <p>Sign the agreement to hold the June rate of £70 per licence and book your first Elite onboarding session.</p>
+      </div>
+    </div>
+
+    <div class="final-cta">
+      <p>Ready to confirm? Open the formal quotation and we'll get the kick-off booked.</p>
+      <a href="https://landing.bigchange.com/gZAWNXNco15t1Q2T4D" target="_blank" rel="noopener" class="btn btn-green">View formal quotation <span class="arrow">→</span></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>Built for Office Furniture Group · Danny Buchan.</p>
+    <p>&copy; 2026 BigChange · Part of Simpro Group.</p>
+  </div>
+</footer>
+
+</main>
+
+<!-- ============================================================ FEATURE EXPLORER ============================================================ -->
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const grid = document.getElementById('feature-grid');
+  const content = document.getElementById('feature-display-content');
+  if (!grid || !content) return;
+
+  const features = [
+    { name: 'Reporting & JustAsk AI', icon: 'monitoring', desc: 'Ask your data a question in plain English — open invoices, van utilisation, your most profitable dealers — and get the answer, and a chart, in seconds. The reporting layer you don\u2019t have today.' },
+    { name: 'CRM & Order Intake', icon: 'contacts', desc: 'Every manufacturer and dealer you work for, with their sites and contacts in one place. The job that lands by email is logged against the right account, with its full history attached.' },
+    { name: 'Plan, Schedule & Dispatch', icon: 'event_available', desc: 'A drag-and-drop diary for take-and-fit, installs, moves and clearances. Build a van\u2019s day \u2014 two jobs or ten \u2014 and see at a glance which jobs can be grouped onto one run.' },
+    { name: 'Live Tracking & Fleet', icon: 'pin_drop', desc: 'Hard-wired trackers included as standard, with your vans on the live map alongside the jobs. Plus MOT, tax, service and insurance alerts and enforced driver vehicle checks.' },
+    { name: 'Mobile App (JobWatch)', icon: 'smartphone', desc: 'Installers run the job from a tablet: job sheet, before-and-after photos with time and location stamps, materials used and the customer\u2019s signature \u2014 no paper to bring back.' },
+    { name: 'Proof of Delivery & Sign-off', icon: 'task_alt', desc: 'Time-stamped, geo-located proof that goods arrived in good condition and were installed and signed for \u2014 attached to the job and ready to share with the client.' },
+    { name: 'Job Costing & Profitability', icon: 'account_tree', desc: 'Labour, travel and materials captured against each job, so you can see your most and least profitable clients instead of guessing at the end of the month.' },
+    { name: 'Invoicing & Xero', icon: 'request_quote', desc: 'Raise the invoice the moment the job\u2019s signed and push it straight into Xero \u2014 no double-keying, and nothing sitting in a paper stack waiting to be billed.' },
+    { name: 'Storage & Asset Tracking', icon: 'warehouse', desc: 'Log items into your Essex warehouse, track them through storage and redeliver \u2014 all against the customer record, so nothing goes missing between moves.' },
+    { name: 'Health & Safety / RAMS', icon: 'health_and_safety', desc: 'Risk assessments and vehicle checks required on the tablet before work can start, stored against the job with photos and a full audit trail.' },
+    { name: 'Stock & Materials', icon: 'inventory', desc: 'Track fixings, fittings and materials from store to van to site, so the crew turns up with exactly what the install needs.' },
+    { name: 'Customer Portal', icon: 'visibility', desc: 'Give your dealer and manufacturer clients a live window into job status and proof of delivery \u2014 fewer \u201Cwhere\u2019s my install?\u201D calls into the office.' }
+  ];
+
+  function paint(f) {
+    content.innerHTML =
+      '<div class="detail-icon"><span class="material-symbols-outlined">' + f.icon + '</span></div>' +
+      '<h3>' + f.name + '</h3>' +
+      '<p>' + f.desc + '</p>';
+  }
+
+  function render(f) {
+    content.style.opacity = 0;
+    setTimeout(() => { paint(f); content.style.opacity = 1; }, 180);
+  }
+
+  features.forEach((f, i) => {
+    const tile = document.createElement('button');
+    tile.type = 'button';
+    tile.className = 'feature-tile' + (i === 0 ? ' active' : '');
+    tile.innerHTML =
+      '<span class="material-symbols-outlined">' + f.icon + '</span>' +
+      '<span class="tile-name">' + f.name + '</span>';
+    tile.addEventListener('click', () => {
+      grid.querySelectorAll('.feature-tile').forEach(t => t.classList.remove('active'));
+      tile.classList.add('active');
+      render(f);
+    });
+    grid.appendChild(tile);
+  });
+
+  paint(features[0]);
+});
+</script>
+
+<!-- Gantt + reveal -->
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const ganttBars = document.querySelectorAll('.gantt-bar');
+  const ganttTitle = document.getElementById('gantt-title');
+  const ganttTimeline = document.getElementById('gantt-timeline');
+  const ganttDescription = document.getElementById('gantt-description');
+  const displayBox = document.getElementById('gantt-details-display');
+
+  if (ganttBars.length && ganttTitle && displayBox) {
+    ganttBars.forEach(bar => {
+      bar.addEventListener('click', () => {
+        displayBox.style.opacity = '0.5';
+        setTimeout(() => {
+          ganttTitle.textContent = bar.dataset.title;
+          ganttTimeline.textContent = bar.dataset.timeline;
+          ganttDescription.textContent = bar.dataset.description;
+          displayBox.style.opacity = '1';
+        }, 140);
+        ganttBars.forEach(b => b.classList.remove('active'));
+        bar.classList.add('active');
+      });
+    });
+  }
+
+  const revealEls = document.querySelectorAll('.section-head, .psoblock, .case-card, .cred-why, .state-card, .support-card, .next-step, .platform-explorer, .ai-banner, .timeline-wrapper, .elite-col, .quote-card');
+  revealEls.forEach(el => el.classList.add('reveal'));
+
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in-view');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    revealEls.forEach(el => observer.observe(el));
+  } else {
+    revealEls.forEach(el => el.classList.add('in-view'));
+  }
+});
+</script>
+
+</body>
+</html>
